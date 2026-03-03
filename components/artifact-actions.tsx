@@ -101,7 +101,6 @@ export const ArtifactActions = memo(
     if (prevProps.artifact.content !== nextProps.artifact.content) {
       return false;
     }
-
     return true;
   }
 );
